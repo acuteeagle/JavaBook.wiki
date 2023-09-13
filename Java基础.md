@@ -1,6 +1,22 @@
-#
-1.JAVA基础<br>
-2.JVM虚拟机<br>
+#JVM虚拟机<br>
+
+#高并发编程<br>
+##volatile
+MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。<br>
+##CAS原理
+##sychronized原理
+
+#Spring框架<br>
+spring事务传播模式(REQUIRED 、SUPPORTS、MANDATORY、NEVER)<br>
+spring扩展修改https://juejin.cn/post/7145084738775023646<br>
+spring观察者模式<br>一个事件执行后调用一系列操作。https://juejin.cn/post/7214699255507959869<br>
+
+#Netty框架<br>
+epoll_create、epoll_ctl、epoll_wait三个指令<br>
+
+#数据结构和算法<br>
+
+
 3.算法题目<br>
 4.高并发编程<br>
 5.基础框架原理及设计思想(spring、)<br>
@@ -20,9 +36,9 @@ https://www.baeldung.com/spring-transactional-propagation-isolation<br>
 13.代理模式<br>
 
 14.spring扩展修改<br>
-https://juejin.cn/post/7145084738775023646
 
-#手册<br>
+
+#附录<br>
 x86指令:
 https://www.cs.virginia.edu/~evans/cs216/guides/x86.html<br>
 java api:
