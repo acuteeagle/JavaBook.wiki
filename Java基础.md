@@ -8,7 +8,7 @@ MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓�
 * sychronized原理
 
 # 应用框架
-## spring框架  
+## spring框架 
 * spring事务传播模式  
 REQUIRED 、SUPPORTS、MANDATORY、NEVER  
 * spring扩展修改  
