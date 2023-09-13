@@ -7,15 +7,19 @@ MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓�
 * CAS原理
 * sychronized原理
 
-#Spring框架<br>
-spring事务传播模式(REQUIRED 、SUPPORTS、MANDATORY、NEVER)<br>
-spring扩展修改https://juejin.cn/post/7145084738775023646<br>
-spring观察者模式<br>一个事件执行后调用一系列操作。https://juejin.cn/post/7214699255507959869<br>
+# 应用框架
+## spring框架  
+* spring事务传播模式  
+REQUIRED 、SUPPORTS、MANDATORY、NEVER  
+* spring扩展修改  
+https://juejin.cn/post/7145084738775023646  
+* spring观察者模式 
+https://juejin.cn/post/7214699255507959869  
 
-#Netty框架<br>
-epoll_create、epoll_ctl、epoll_wait三个指令<br>
+## Netty框架  
+汇编层epoll_create、epoll_ctl、epoll_wait三个指令  
 
-#数据结构和算法<br>
+# 数据结构和算法  
 
 
 3.算法题目<br>
