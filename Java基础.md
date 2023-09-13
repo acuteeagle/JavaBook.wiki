@@ -3,7 +3,7 @@
 
 # 高并发编程
 ## volatile
-MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。<br>
+MESI缓存一致性，单核CPU缓存修改刷回主存，并通知其他CPU缓存更新。JVM底层OderAccess::fence通过汇编lock add1实现。  
 ##CAS原理
 ##sychronized原理
 
