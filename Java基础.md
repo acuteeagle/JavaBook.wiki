@@ -55,3 +55,6 @@ https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-6.html
 
 DPDK技术介绍. 
 https://zhuanlan.zhihu.com/p/547625974
+
+读书：
+https://mp.weixin.qq.com/s?__biz=MzA4OTkyNjE2OA==&mid=2247496090&idx=2&sn=1c3cee10e3ada3f571950b5150dfecf6&chksm=9011ceeda76647fb04b1d721f17d5f99f0af8bcbbdd8841d5349034b05a08bfdd8ed6350fb4d&scene=27
